@@ -1,0 +1,13 @@
+# Estado de runtime
+.paused
+token-usage.log
+
+# PyInstaller
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Dados pessoais
+*.log
