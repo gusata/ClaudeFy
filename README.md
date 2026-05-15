@@ -122,3 +122,5 @@ notyclaude/
 2. Delete the `.exe`
 3. Delete the folder `%APPDATA%\Claude Notifier`
 4. Remove the `Stop` hook entry from `~/.claude/settings.json` manually, or simply run the app once more and then delete it — the hook points to a path that no longer exists and will be ignored
+# ClaudeFy
+Native Windows toast notifications showing token usage and plan limits after every Claude Code response.
